@@ -1,8 +1,6 @@
 import math
 def square(side):
-    area = side * side
-    if area == int(area):
-        return int(area)
-    return math.ceil (area)
-result = square(6)
-print(result)
+   return math.ceil(side ** 2)
+side_square = float(input("Введите сторону квадрата: "))
+result = square(side_square)
+print(f"Площадь квадрата: {result}")
